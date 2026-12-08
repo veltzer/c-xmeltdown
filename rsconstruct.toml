@@ -84,6 +84,10 @@ args = ["--offline", "--no-progress", "--persona=auditor"]
 [processor.checker.rumdl]
 src_files = ["README.md"]
 
+# spell-check the Markdown that rumdl lints (accepted words: .zspell-words)
+[processor.checker.zspell]
+src_files = ["README.md"]
+
 # ─── xml / svg ───────────────────────────────────────────────────────────────
 
 [processor.checker.ixmllint]
